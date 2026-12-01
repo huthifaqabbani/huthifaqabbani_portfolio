@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huthifa Qabbani — Visual Designer &amp; Creative Technologist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Side Navigation (desktop) -->
+<nav class="side-nav" id="sideNav" aria-label="Primary">
+  <div class="logo">HQ</div>
+  <div class="nav-links">
+    <a href="#home" class="nav-link active" data-section="home" aria-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9.5a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V10"/></svg>
+    </a>
+    <a href="#about" class="nav-link" data-section="about" aria-label="About">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.2-4 4.2-6 7-6s5.8 2 7 6"/></svg>
+    </a>
+    <a href="#skills" class="nav-link" data-section="skills" aria-label="Skills">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.8 2.8M15.2 15.2 18 18M18 6l-2.8 2.8M8.8 15.2 6 18"/><circle cx="12" cy="12" r="3"/></svg>
+    </a>
+    <a href="#work" class="nav-link" data-section="work" aria-label="Work">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/></svg>
+    </a>
+    <a href="#contact" class="nav-link" data-section="contact" aria-label="Contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 6.5 8 6 8-6"/></svg>
+    </a>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<button class="mobile-nav-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<div class="mobile-nav-panel" id="mobilePanel">
+  <a href="#home" class="m-link active">Home</a>
+  <a href="#about" class="m-link">About</a>
+  <a href="#skills" class="m-link">Skills</a>
+  <a href="#work" class="m-link">Work</a>
+  <a href="#contact" class="m-link">Contact</a>
+</div>
+
+<div class="talk-btn-wrap">
+  <a href="#home" class="brand-logo" aria-label="Huthifa Qabbani — home">
+    <img src="assets/images/logo.png" alt="Huthifa Qabbani logo">
+  </a>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-image-full">
+    <img src="assets/images/hero.png" alt="Huthifa Qabbani working at his creative desk setup with a laptop, monitor and camera, lit in blue and violet ambient light" width="1086" height="1228">
+    <div class="hero-image-fade" aria-hidden="true"></div>
+  </div>
+  <div class="hero-overlay">
+    <div class="hero-glow-orb one"></div>
+    <div class="hero-glow-orb two"></div>
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow reveal">HELLO, I'M</p>
+        <h1 class="reveal">HUTHIFA<br>QABBANI</h1>
+        <p class="hero-role reveal">
+          <span>Visual Designer</span><span class="dot">·</span><span>Creative Technologist</span><span class="dot">·</span><span>Digital Artist</span>
+        </p>
+        <p class="hero-copy reveal">I create meaningful visual experiences where art, design and technology meet.</p>
+        <div class="hero-ctas reveal">
+          <a href="#work" class="btn-primary" data-magnetic>
+            VIEW MY WORK
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="btn-secondary" data-magnetic>LET'S CONNECT</a>
+        </div>
+        <a href="HuthifaCV.pdf" class="cv-link reveal" id="cvLink" target="_blank" rel="noopener" onclick="event.stopImmediatePropagation()" style="margin-top:26px; display:inline-flex;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          DOWNLOAD CV
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="line"></div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-card">
+    <span class="about-badge"><span class="dot-ico"></span>01</span>
+    <div class="about-grid">
+      <div class="about-photo">
+        <img src="assets/images/about.png" alt="Huthifa Qabbani illustrated portrait, arms crossed, with a blue and violet light streak" loading="lazy">
+      </div>
+      <div class="about-text">
+        <h2>ABOUT ME</h2>
+        <p>I'm <strong>Huthifa Qabbani</strong>, a Visual Designer and Creative Technologist passionate about transforming ideas into meaningful visual experiences.</p>
+        <p>I combine graphic design, digital art, motion, visual storytelling and technology to create work that is expressive, functional and memorable.</p>
+        <div class="sig">Huthifa Qabbani</div>
+      </div>
+      <div class="about-stats-panel">
+        <div class="stat-row violet">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c2 1.4 4 2 6.5 2 0 8-2.7 12.4-6.5 16C8.2 17.4 5.5 13 5.5 5 8 5 10 4.4 12 3Z"/><circle cx="12" cy="10.4" r="2.1"/></svg></div>
+          <div><span class="stat-num">14+</span></div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-row violet">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8Z"/></svg></div>
+          <div><span class="stat-num">1000+</span></div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-row blue">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20c.8-3.6 3.3-5.6 6.5-5.6s5.7 2 6.5 5.6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.6c2.5.2 4.2 2 4.8 4.7"/></svg></div>
+          <div><span class="stat-num">ALL</span></div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-row violet">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></div>
+          <div><span class="stat-num">100%</span></div>
+          <div class="stat-label">Passion</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-header-grid reveal">
+    <div>
+      <div class="skills-head-row">
+        <span class="skills-num-badge">02</span>
+        <span class="skills-eyebrow">WHAT I DO BEST</span>
+      </div>
+      <div class="skills-title-row">
+        <h2 class="skills-title">My <span class="grad">Skills</span></h2>
+        
+      </div>
+      <div><span class="skills-tagline">Design · Technology · Impact.</span></div>
+      <p class="skills-copy">I combine creativity, design expertise, and modern technology to turn ideas into meaningful visual experiences that make a real impact.</p>
+    </div>
+    <div class="skills-header-image">
+      <img src="assets/images/skills-header.png" alt="Design workspace showing a laptop with a wave art piece on screen, surrounded by floating UI panels for color palettes, typography, vector paths, and code">
+    </div>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-card" data-tilt style="--card-c1:#EC4899; --card-c2:#A21CAF; --card-glow:rgba(236,72,153,0.28);">
+      <div class="card-deco"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 1 0 9 9c0-1-.8-1.6-1.8-1.6h-2.6a2.4 2.4 0 0 1-2.4-2.4V6.4C14.2 4.5 13.4 3 12 3Z"/></svg></div>
+      <div class="cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a9 9 0 1 0 9 9c0-1-.8-1.6-1.8-1.6h-2.6a2.4 2.4 0 0 1-2.4-2.4V6.4C14.2 4.5 13.4 3 12 3Z"/><circle cx="7.5" cy="12" r="1"/><circle cx="9.5" cy="8" r="1"/><circle cx="14.5" cy="16.5" r="1"/></svg></div>
+      <h3>GRAPHIC DESIGN</h3>
+      <div class="cat-underline"></div>
+      <div class="skill-item">
+        <span class="skill-badge" style="--badge-bg:rgba(49,168,255,0.16)"><svg viewBox="0 0 24 24" style="color:#31A8FF" fill="currentColor"><path d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2-.26 0-.49 0-.68.01-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03.01-.31-.07-.62-.23-.89-.17-.26-.41-.46-.7-.57zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.391 11.65c-.399.56-.959.98-1.609 1.22-.68.25-1.43.34-2.25.34-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11.17 0 .33 0 .56-.01.24-.01.49-.01.76-.02s.56-.01.87-.02c.31-.01.61-.01.91-.01.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.149.42.229.85.229 1.3.001.86-.199 1.57-.6 2.13zm7.091 3.89c-.28.4-.671.709-1.12.891-.49.209-1.09.318-1.811.318-.459 0-.91-.039-1.359-.129-.35-.061-.7-.17-1.02-.32-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09.029-.02.06-.01.09.01.39.23.8.391 1.24.49.379.1.779.15 1.18.15.38 0 .65-.051.83-.141.16-.07.27-.24.27-.42 0-.141-.08-.27-.24-.4-.16-.129-.489-.279-.979-.471-.51-.18-.979-.42-1.42-.719-.31-.221-.569-.51-.761-.85-.159-.32-.239-.67-.229-1.021 0-.43.12-.84.341-1.21.25-.4.619-.72 1.049-.92.469-.239 1.059-.349 1.769-.349.41 0 .83.03 1.24.09.3.04.59.12.86.23.039.01.08.05.1.09.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1-.09.02-.14.02-.18 0-.3-.16-.62-.27-.96-.34-.37-.08-.74-.13-1.12-.13-.2-.01-.41.02-.601.07-.129.03-.24.1-.31.2-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27.229.12.47.23.709.33.541.18 1.061.43 1.541.73.33.209.6.49.789.83.16.318.24.67.23 1.029.011.471-.129.94-.389 1.331z"/></svg></span>
+        <span class="skill-label">Photoshop</span>
+        <div class="meter" style="--pct:95%"><span></span></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-badge" style="--badge-bg:rgba(255,154,0,0.16)"><svg viewBox="0 0 24 24" style="color:#FF9A00" fill="currentColor"><path d="M10.53 10.73c-.1-.31-.19-.61-.29-.92-.1-.31-.19-.6-.27-.89-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721-.09-.269-.18-.559-.27-.859zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zM14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16zm3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14v7.7zm-.209-9.03c-.231.24-.571.37-.911.35-.33.01-.65-.12-.891-.35-.23-.25-.35-.58-.34-.92-.01-.34.12-.66.359-.89.242-.23.562-.35.892-.35.391 0 .689.12.91.35.22.24.34.56.33.89.01.34-.11.67-.349.92z"/></svg></span>
+        <span class="skill-label">Illustrator</span>
+        <div class="meter" style="--pct:90%"><span></span></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-badge" style="--badge-bg:rgba(255,51,102,0.16)"><svg viewBox="0 0 24 24" style="color:#FF3366" fill="currentColor"><path d="M4.25.3C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm11.31 5.13h2.03c.05-.01.09.03.1.07v9.54c0 .18.01.38.02.6.02.21.03.41.04.58 0 .07-.03.13-.1.16-.52.22-1.07.38-1.63.48-.5.09-1.02.14-1.54.14-.74.01-1.48-.14-2.15-.45-.63-.29-1.15-.77-1.51-1.36-.37-.61-.55-1.37-.55-2.28-.01-.74.18-1.47.55-2.11.38-.65.93-1.19 1.59-1.55.7-.39 1.54-.58 2.53-.58.05 0 .12 0 .21.01s.19.01.31.02V5.54c0-.07.03-.11.1-.11zm-8.93.86h1.95c.06-.01.12.03.13.1.01.01.01.02.01.03v10.26c0 .11-.05.16-.14.16H6.62c-.09 0-.13-.05-.13-.16V6.42c0-.09.05-.13.14-.13zm8.23 4.24c-.39 0-.78.08-1.13.26-.34.17-.63.42-.85.74-.22.32-.33.75-.33 1.27-.01.35.05.7.17 1.03.1.27.25.51.45.71.19.18.42.32.68.4.27.09.55.13.83.13.15 0 .29-.01.42-.02.13.01.25-.01.36-.05v-4.4c-.09-.02-.18-.04-.27-.05-.11-.01-.22-.02-.33-.02z"/></svg></span>
+        <span class="skill-label">InDesign</span>
+        <div class="meter" style="--pct:80%"><span></span></div>
+      </div>
+    </div>
+
+    <div class="skill-card" data-tilt style="--card-c1:#2563EB; --card-c2:#0EA5E9; --card-glow:rgba(37,99,235,0.28);">
+      <div class="card-deco"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="4" width="18" height="13" rx="2"/></svg></div>
+      <div class="cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+      <h3>UI / DIGITAL</h3>
+      <div class="cat-underline"></div>
+      <div class="skill-item">
+        <span class="skill-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.8"><path d="M4 3v18l5-4h11L4 3Z"/></svg></span>
+        <span class="skill-label">UI Design</span>
+        <div class="meter" style="--pct:88%"><span></span></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.6 3.6 5.8 3.6 9s-1.2 6.4-3.6 9c-2.4-2.6-3.6-5.8-3.6-9S9.6 5.6 12 3Z"/></svg></span>
+        <span class="skill-label">Web Design</span>
+        <div class="meter" style="--pct:80%"><span></span></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.8"><path d="m12 2 2.2 6.8H21l-5.6 4.1 2.2 6.8L12 15.6l-5.6 4.1 2.2-6.8L3 8.8h6.8Z"/></svg></span>
+        <span class="skill-label">Creative Direction</span>
+        <div class="meter" style="--pct:85%"><span></span></div>
+      </div>
+    </div>
+
+    <div class="skill-card" data-tilt style="--card-c1:#F59E0B; --card-c2:#EA580C; --card-glow:rgba(245,158,11,0.28);">
+      <div class="card-deco"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg></div>
+      <div class="cat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg></div>
+      <h3>CREATIVE TECHNOLOGY</h3>
+      <div class="cat-underline"></div>
+      <div class="skill-item">
+        <span class="skill-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.6 3.6 5.8 3.6 9s-1.2 6.4-3.6 9c-2.4-2.6-3.6-5.8-3.6-9S9.6 5.6 12 3Z"/></svg></span>
+        <span class="skill-label">Creative Web</span>
+        <div class="meter" style="--pct:80%"><span></span></div>
+      </div>
+      <div class="skill-item">
+        <span class="skill-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#EA580C" stroke-width="1.8"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></span>
+        <span class="skill-label">AI Workflows</span>
+        <div class="meter" style="--pct:90%"><span></span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="skills-footer reveal">
+    <div class="skills-footer-left">
+      <div class="rocket-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2c3 2 5 6 5 10 0 2-1 4-2 5l-3 3-3-3c-1-1-2-3-2-5 0-4 2-8 5-10Z"/><circle cx="12" cy="10" r="1.6"/><path d="M9 17c-2 1-2 3-3 4M15 17c2 1 2 3 3 4"/></svg></div>
+      <div>
+        <p class="skills-footer-line">Always <span class="hl-blue">learning</span>. Always <span class="hl-pink">building</span>. Always <span class="hl-violet">creating</span>.</p>
+        <p class="skills-footer-sub">Exploring new tools and pushing creative boundaries.</p>
+      </div>
+    </div>
+    <div class="skills-footer-sig">Huthifa</div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="skills-header-grid reveal">
+    <div>
+      <div class="skills-head-row">
+        <span class="skills-num-badge">03</span>
+        <span class="skills-eyebrow">SELECTED PROJECTS</span>
+      </div>
+      <h2 class="skills-title">My <span class="grad">Creative Work</span></h2>
+      <div><span class="skills-tagline">Ideas · Creativity · Innovation</span></div>
+      <p class="skills-copy">A selection of visual experiments, identities, digital experiences and creative projects.</p>
+    </div>
+    <div class="skills-header-image work-header-image">
+      <img src="assets/images/work-header.png" alt="Design workspace showing a laptop with a portfolio grid on screen, surrounded by floating brand identity and UI mockup panels">
+    </div>
+  </div>
+
+  <div class="filters reveal" id="filters">
+    <button class="filter-btn active" data-filter="all">ALL</button>
+    <button class="filter-btn" data-filter="branding">BRANDING</button>
+    <button class="filter-btn" data-filter="graphic">GRAPHIC DESIGN</button>
+    <button class="filter-btn" data-filter="packaging">PACKAGING</button>
+    <button class="filter-btn" data-filter="socialmedia">SOCIAL MEDIA</button>
+    <button class="filter-btn" data-filter="webapp">WEB &amp; APP</button>
+    <button class="filter-btn" data-filter="video">VIDEO</button>
+  </div>
+
+  <div class="masonry" id="masonry"></div>
+
+  <div class="view-more-wrap reveal">
+    <button class="btn-pill" id="viewMoreBtn">VIEW MORE PROJECTS</button>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal-backdrop" id="modalBackdrop">
+  <button class="modal-nav prev" id="modalPrev" aria-label="Previous project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m15 18-6-6 6-6"/></svg></button>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modalClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    <div class="modal-art" id="modalArt">
+      <div class="modal-feed" id="modalFeed"></div>
+    </div>
+    <div class="modal-info">
+      <div class="m-cat" id="modalCat"></div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+  <button class="modal-nav next" id="modalNext" aria-label="Next project"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 6 6 6-6 6"/></svg></button>
+</div>
+
+<!-- CONTACT / FOOTER -->
+<section id="contact" style="padding-bottom:0;">
+  <div class="section-head reveal">
+    <span class="section-num">04</span>
+    <div>
+      <h2>Let's Connect</h2>
+      <p class="section-sub">Have a project in mind, or just want to say hello? I'd love to hear from you.</p>
+    </div>
+  </div>
+  <a href="mailto:huthifaqabbani93@gmail.com" class="btn-primary reveal" data-magnetic style="width:fit-content;">
+    SAY HELLO
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+  <div class="contact-links reveal">
+    <a href="mailto:huthifaqabbani93@gmail.com" class="contact-link" aria-label="Email" title="Email">
+      <img src="assets/icons/mail.png" alt="" class="contact-icon contact-icon-wide">
+    </a>
+    <a href="tel:+9647747938304" class="contact-link" aria-label="Call" title="Call">
+      <img src="assets/icons/phone.png" alt="" class="contact-icon">
+    </a>
+    <a href="https://wa.me/9647747938304" target="_blank" rel="noopener" class="contact-link" aria-label="WhatsApp" title="WhatsApp">
+      <img src="assets/icons/whatsapp.png" alt="" class="contact-icon">
+    </a>
+    <a href="#" class="contact-link" aria-label="Facebook" title="Facebook">
+      <img src="assets/icons/facebook.png" alt="" class="contact-icon contact-icon-narrow">
+    </a>
+    <a href="#" class="contact-link" aria-label="Instagram" title="Instagram">
+      <img src="assets/icons/instagram.png" alt="" class="contact-icon">
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="f-left">© 2026 Huthifa Qabbani. All rights reserved.</div>
+  <div class="f-right">Designed &amp; Developed with <span>&hearts;</span> by Huthifa Qabbani</div>
+</footer>
+
+<script src="projects-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

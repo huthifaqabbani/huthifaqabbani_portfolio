@@ -1,0 +1,2 @@
+Sample Project
+This is a sample project so you can see how it looks. Delete this folder and add your own projects.
